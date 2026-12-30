@@ -160,7 +160,7 @@ const Contact: React.FC = () => {
             >
               {status === 'loading' ? (
                 <span className="flex items-center justify-center gap-2">
-                  <motion.spin 
+                  <motion.div
                     className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full"
                     animate={{ rotate: 360 }}
                     transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
