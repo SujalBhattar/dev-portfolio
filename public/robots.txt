@@ -1,0 +1,13 @@
+# Robots.txt for Alex Chen Portfolio
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://alexchen.dev/sitemap.xml
+
+# Disallow private/admin paths (none currently)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Crawl-delay for polite crawling
+Crawl-delay: 10
